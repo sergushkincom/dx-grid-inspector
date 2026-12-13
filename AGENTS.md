@@ -1,7 +1,7 @@
 # dx-grid-inspector
 
 Open-source (MIT) design-token inspector and drop-in host overlay. React 19, Vite,
-Tailwind v4. Live at dx-grid-inspector.vercel.app.
+Tailwind v4. Live at https://dx-grid-inspector.pages.dev.
 
 **Shipped and public.** This is the flagship public dev-tool proof, cited in the
 capability ledger under open-source DX tooling. Changes here affect a public claim, so
@@ -34,7 +34,12 @@ ahead. Do not sync back to the console, which is parked.
 
 ## Deployment
 
-Vercel is live. There is also a Cloud Run path — `Dockerfile`, `nginx.conf.template`,
+Cloudflare Pages at https://dx-grid-inspector.pages.dev. Static only: build command
+`npm run build`, output directory `dist`, `NODE_VERSION=22`. No server code — no
+`functions/` directory, no `_worker.js`, no API routes. https://dx-grid-inspector.vercel.app
+stays up for now; do not change that Vercel project.
+
+There is also a Cloud Run path — `Dockerfile`, `nginx.conf.template`,
 `deploy.sh` targeting project `dx-grid-sandbox-1`. Per `DEPLOYMENT_TODO.md` that GCP
 project was never created and the deploy has never run. Treat it as untested.
 

@@ -4,11 +4,15 @@
   "description": "Inspect a real React UI in development, calibrate its radius, padding and colour tokens, and copy them out as CSS, JSON or an agent prompt. No backend and no AI calls.",
   "license": "MIT",
   "type": "module",
+  "packageManager": "npm@10.9.9",
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24.0.0"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/JennHull-builds/dx-grid-inspector.git"
   },
-  "homepage": "https://dx-grid-inspector.vercel.app",
+  "homepage": "https://dx-grid-inspector.pages.dev",
   "author": {
     "name": "Jennifer Hull",
     "url": "https://jenniferhull.co.za"
@@ -55,7 +59,6 @@
     "@types/node": "^24.13.3",
     "@types/react": "^19.2.17",
     "@types/react-dom": "^19.2.3",
-    "@vercel/analytics": "^2.0.1",
     "@vitejs/plugin-react": "^6.0.4",
     "eslint": "^10.8.0",
     "eslint-plugin-react-hooks": "^7.1.1",

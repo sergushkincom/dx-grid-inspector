@@ -13,7 +13,7 @@ It doesn't replace DevTools. It's for the step after, when you've found the righ
 npm install -D dx-grid-inspector
 ```
 
-**Live demo:** [dx-grid-inspector.vercel.app](https://dx-grid-inspector.vercel.app)
+**Live demo:** [dx-grid-inspector.pages.dev](https://dx-grid-inspector.pages.dev)
 
 ![The live harness with the Template Grid Manager, Token Calibration Unit, and Live Token Preview](https://raw.githubusercontent.com/JennHull-builds/dx-grid-inspector/main/docs/harness-screenshot.png)
 
