@@ -56,7 +56,7 @@ Overlay:  Inspect host element → read DesignProperties → HUD
 - **Framework:** React 19 + TypeScript (strict mode)
 - **Build engine:** Vite (`@tailwindcss/vite` plugin)
 - **Styling:** Tailwind CSS v4 (native CSS variables)
-- **Target deployment:** Vercel (demo hosting; optional Vercel Analytics in `App.tsx`)
+- **Target deployment:** Cloudflare Pages, static site (`npm run build` → `dist`). https://dx-grid-inspector.vercel.app stays up for now.
 
 ## Core Architecture
 

@@ -39,7 +39,7 @@ npm and wraps its app in `DxInspector`, in development only. `INTEGRATION.md` is
 - Package: `vite.lib.config.ts` builds `src/lib/entry.ts` into one ES module and one
   `dx:`-prefixed stylesheet in `dist-lib/`. A host needs React 18.2+ or 19, and no Tailwind
 - `localStorage` via `harnessStorage.ts` — per-browser, never leaves the machine
-- No backend, no accounts, no telemetry beyond `@vercel/analytics` on the demo
+- No backend, no accounts, no telemetry
 
 ## Files
 

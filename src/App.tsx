@@ -1,5 +1,4 @@
 import { useEffect, useRef, useState } from 'react'
-import { Analytics } from '@vercel/analytics/react'
 import { SiteBrand, SiteFooter, SiteHint } from './site/SiteChrome'
 import { DxGridVoice } from './DxGridVoice'
 import { DxHostOverlay } from './DxHostOverlay'
@@ -209,7 +208,6 @@ function App() {
 
   return (
     <div className="box-border flex h-dvh w-full flex-col overflow-hidden bg-dx-surface-0 text-slate-300">
-      <Analytics />
       <header className="relative flex shrink-0 items-center justify-between gap-3 px-3 py-3 sm:gap-4 sm:px-4 lg:gap-8 lg:px-6 lg:py-3.5">
         <h1 className="sr-only">DX Grid: spatial grid and token inspector</h1>
         <div className="flex min-w-0 items-center gap-6">
