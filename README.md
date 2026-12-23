@@ -1,5 +1,7 @@
 # DX Spatial Grid & Token Inspector
 
+**Live demo:** [grid-inspector.sergushkin.dev](https://grid-inspector.sergushkin.dev)
+
 > Inspect a real React UI while you develop. Click an element, calibrate its radius, padding and colours on the live page, and leave with CSS, JSON or an agent prompt. No backend and no AI calls.
 
 It doesn't replace DevTools. It's for the step after, when you've found the right values and need them in your tokens.
@@ -12,8 +14,6 @@ It doesn't replace DevTools. It's for the step after, when you've found the righ
 ```bash
 npm install -D dx-grid-inspector
 ```
-
-**Live demo:** [dx-grid-inspector.pages.dev](https://dx-grid-inspector.pages.dev)
 
 ![The live harness with the Template Grid Manager, Token Calibration Unit, and Live Token Preview](https://raw.githubusercontent.com/JennHull-builds/dx-grid-inspector/main/docs/harness-screenshot.png)
 
