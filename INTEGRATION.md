@@ -180,6 +180,6 @@ Prefer the package. The components use `dx:`-prefixed Tailwind v4 classes that `
 
 ## Reference
 
-- Live demo: https://dx-grid-inspector.pages.dev
+- Live demo: https://grid-inspector.sergushkin.dev
 - Package entry: `src/lib/index.ts` · stylesheet: `src/lib/styles.css` · build: `npm run build:lib`
 - Full demo shell: `src/App.tsx` (`appMode === 'harness' | 'overlay'`)
